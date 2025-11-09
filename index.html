@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Semi-solid Fermentation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="#" onclick="showTab('home')">Home</a>
+      <a href="#" onclick="showTab('ourprocess')">Our Process</a>
+      <a href="#" onclick="showTab('images')">Images</a>
+      <a href="#" onclick="showTab('choosingus')">Choosing Us</a>
+      <a href="#" onclick="showTab('ai')">AI</a>
+    </nav>
+  </header>
+
+  <section id="home" class="container">
+    <h1>AI & Sustainable Development Goals</h1>
+
+    <h2>SDG-Related Goals</h2>
+    <ul>
+      <li><span class="highlight">SDG 3:</span> Good health and well-being — Avoid using toxic food...</li>
+      <li><span class="highlight">SDG 12:</span> Responsible Consumption and Production — Promote...</li>
+      <li><span class="highlight">SDG 15:</span> Animal Welfare — Protect livestock ecosystems...</li>
+    </ul>
+
+    <p class="quote">“Start with curiosity, combine with insight and end up by the change.”</p>
+  </section>
+
+  <section id="ourprocess" class="container hidden">
+    <h1>How the Technology Works</h1>
+    <div class="gallery">
+      <div class="img-box">
+        <img src="images/pic1.jpg" alt="Ảnh 1" class="main-img">
+        <img src="images/pic2.jpg" alt="Góc ảnh 1" class="corner-img">
+      </div>
+      <div class="img-box">
+        <img src="images/pic3.jpg" alt="Ảnh 2" class="main-img">
+        <img src="images/pic4.jpg" alt="Góc ảnh 2" class="corner-img">
+      </div>
+    </div>
+  </section>
+
+  <section id="images" class="container hidden">
+    <img src="images/pic5.jpg" alt="Fermentation" style="width: 100%; border-radius: 10px;">
+  </section>
+
+  <section id="choosingus" class="container hidden">
+    <h2>Why You Should Choose Our Product</h2>
+    <div class="comparison-table">
+      <table>
+        <tr><th>Criteria</th><th>Normal Dry Fermentation</th><th>Semi-solid Fermentation</th></tr>
+        <tr><td>Moisture</td><td>Very low</td><td>Medium (40–70%)</td></tr>
+        <tr><td>Microbial Growth</td><td>Limited</td><td>Strong development</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <section id="ai" class="container hidden">
+    <h1>ASK OUR AI</h1>
+    <p>Type your question below:</p>
+    <textarea id="question" placeholder="Type here..." style="width:100%;height:100px;border-radius:10px;padding:10px;border:1px solid #ccc;"></textarea>
+    <br>
+    <button onclick="askAI()" class="btn">Send</button>
+    <div id="answer" class="answer-box">...</div>
+  </section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
